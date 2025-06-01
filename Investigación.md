@@ -7,6 +7,13 @@
 
 MongoDB es un sistema de base de datos NoSQL orientada a documentos y de código abierto, este hace uso de una estructura en forma de documentos JSON, se puede almacenar varios tipos de datos además de distribuirse en varios sistemas. El diseño dinámico que brinda MongoDB hace que los usuarios puedan expereimentar una flexibilidad sin igual para poder crear registros de datos, realizar consultas de colecciones de documentos y sobre todo para el análisis de grandes cantidades de información. 
 
+**Características**
+
+- No relacional.
+- Escalabilidad.
+- Consultas avanzadas.
+- Alta disponibilidad.
+
 **Ventajas de hacer uso de MongoDB**
 
 - Esquemas de documentos flexibles.
@@ -55,9 +62,39 @@ MongoDB es un sistema de base de datos NoSQL orientada a documentos y de código
 
 **Abrir MongoDB**
 
+**Instalación mongodb-compass**
+
+ir a la página oficial y descarga el .deb para Ubuntu:
+
+🔗 https://www.mongodb.com/try/download/compass
+
+   - Selecciona la versión .deb (64-bit)
+
+   - Ubica el archivo descargado en la carpeta Descargas
+
+Ejecutar en el terminal
+
+- sudo dpkg -i mongodb-compass-*.deb
+
+
+**Después de la instalación exitosa ejecutar:**
+
+
 - mongodb-compass
 
 ![imagen](https://github.com/user-attachments/assets/3994fbb7-f24e-4c55-bb4b-191660222ea2)
+
+
+
+
+
+**BIBLIOGRAFÍA**
+
+- ¿Qué es MongoDB? (2023, March 8). Ibm.com. http://www.ibm.com/es-es/topics/mongodb
+
+- Advantages of. (n.d.). MongoDB. Retrieved June 1, 2025, from https://www-mongodb-com.translate.goog/resources/compare/advantages-of-mongodb?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc&_x_tr_hist=true
+
+
 
 
 

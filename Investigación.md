@@ -83,6 +83,10 @@ Ejecutar en el terminal
 
 - sudo dpkg -i mongodb-compass-*.deb
 
+En caso de error de dependecias
+
+- sudo apt --fix-broken install
+
 
 **Después de la instalación exitosa ejecutar:**
 

@@ -1,3 +1,9 @@
+**PLATAFORMAS WEB**
+
+**COMPUTACIÓN**
+
+**José David Caraguay Armijos**
+
 **INSTALACIÓN Y CREACIÓN DE BASES DE DATOS EN MONGODB** 
 
 ![imagen](https://github.com/user-attachments/assets/6c5ed1dc-7434-41e2-a472-e5f6fbc8aea9)
@@ -84,6 +90,18 @@ Ejecutar en el terminal
 - mongodb-compass
 
 ![imagen](https://github.com/user-attachments/assets/3994fbb7-f24e-4c55-bb4b-191660222ea2)
+
+**Comando para verificar si el servicio MongoDB esta activo**
+
+- sudo systemctl status mongod
+
+![imagen](https://github.com/user-attachments/assets/14d65e3e-8a92-473d-8a45-8357148f6b18)
+
+
+**Comenzar a trabajar en MongoDB**
+
+![imagen](https://github.com/user-attachments/assets/7034173b-6708-4bcb-9dcc-94fc1c7d3ab3)
+
 
 
 

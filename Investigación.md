@@ -25,8 +25,47 @@ MongoDB es un sistema de base de datos NoSQL orientada a documentos y de código
 
 **Importar clave pública de MongoDB**
 
-wget -qO - https://www.mongodb.org/static/pgp/server-7.0.asc | sudo gpg --dearmor -o /usr/share/keyrings/mongodb-server-7.0.gpg
+- wget -qO - https://www.mongodb.org/static/pgp/server-7.0.asc | sudo gpg --dearmor -o /usr/share/keyrings/mongodb-server-7.0.gpg
 
 ![imagen](https://github.com/user-attachments/assets/5b66a9a7-604d-43ae-a0fd-3b1dad16a20d)
+
+
+**Crear el archivo de lista de paquetes**
+
+- echo "deb [ signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/7.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-7.0.list > /dev/null
+
+![imagen](https://github.com/user-attachments/assets/5cd98208-533c-4564-8919-cb28ab346e8b)
+
+**actualizar los paquetes locales**
+
+- sudo apt update
+
+![imagen](https://github.com/user-attachments/assets/15a587a9-cb30-4447-bc65-d3e7b9763b24)
+
+**Instalar MongoDB**
+
+- sudo apt install -y mongodb-org
+
+![imagen](https://github.com/user-attachments/assets/74396f44-fc6d-48af-a49d-d38747359271)
+
+**Habilitar el servicio de MongoDB**
+
+- sudo systemctl start mongod
+- sudo systemctl enable mongod
+
+**Abrir MongoDB**
+
+- mongodb-compass
+
+![imagen](https://github.com/user-attachments/assets/3994fbb7-f24e-4c55-bb4b-191660222ea2)
+
+
+
+
+
+
+
+
+
 
 

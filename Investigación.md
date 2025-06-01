@@ -13,6 +13,7 @@ MongoDB es un sistema de base de datos NoSQL orientada a documentos y de código
 - Escalabilidad.
 - Consultas avanzadas.
 - Alta disponibilidad.
+- Almacenamiento de archivos.
 
 **Ventajas de hacer uso de MongoDB**
 
@@ -93,6 +94,10 @@ Ejecutar en el terminal
 - ¿Qué es MongoDB? (2023, March 8). Ibm.com. http://www.ibm.com/es-es/topics/mongodb
 
 - Advantages of. (n.d.). MongoDB. Retrieved June 1, 2025, from https://www-mongodb-com.translate.goog/resources/compare/advantages-of-mongodb?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=tc&_x_tr_hist=true
+
+- Robledano, A. (2019, October 28). Qué es MongoDB y características. Openwebinars.net. https://openwebinars.net/blog/que-es-mongodb/
+
+
 
 
 
